@@ -1,0 +1,22 @@
+{
+  "train_rows_used": 139442,
+  "test_rows": 116203,
+  "accuracy": 0.9516621773964528,
+  "macro_f1": 0.9225586490791408,
+  "balanced_accuracy": 0.9340107306464586,
+  "mcc": 0.9226248702943474,
+  "rf_accuracy": 0.9526346135641937,
+  "rf_macro_f1": 0.9160127371784739,
+  "baseline_accuracy": 0.48760359026875383,
+  "best_params": {
+    "subsample": 0.85,
+    "reg_lambda": 10,
+    "min_child_weight": 5,
+    "max_depth": 10,
+    "learning_rate": 0.1,
+    "gamma": 0,
+    "colsample_bytree": 0.8
+  },
+  "best_iteration": 1898,
+  "balanced_weights": true
+}
